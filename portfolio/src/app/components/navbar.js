@@ -22,14 +22,6 @@ const Navbar = ({ openFiles, activeFile, onSelect, onClose }) => (
         </div>
       ))}
     </div>
-    {activeFile && (
-      <div className="breadcrumbs">
-        <span>Portfolio</span>
-        <span>›</span>
-        {icon(activeFile)}
-        <span>{activeFile}</span>
-      </div>
-    )}
   </>
 );
 
