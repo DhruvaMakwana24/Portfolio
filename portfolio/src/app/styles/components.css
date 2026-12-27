@@ -230,3 +230,13 @@ footer svg {
 
 /* Keep the explorer icons in colour */
 .sidebar .explorer img { filter: none; }
+
+/* Project cards */
+.editor-body.wide { max-width: 70em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17em, 100%), 1fr)); gap: 1em; }
+.card { display: flex; flex-direction: column; overflow: hidden; padding: 1.25em 1.25em 0; background: rgb(14, 10, 10); border: 1px solid rgb(60, 50, 50); border-radius: 1em; }
+.editor .card h2 { margin: 0; }
+.card a { align-self: flex-start; }
+.card svg { display: block; width: calc(100% + 2.5em); margin: auto -1.25em 0; padding-top: 1em; fill: none; stroke: rgb(255, 130, 70); stroke-width: 0.6; opacity: 0.3; transition: opacity 0.2s; }
+.card:hover, .card:focus-within { border-color: rgb(255, 130, 70); }
+.card:hover svg, .card:focus-within svg { opacity: 1; }
