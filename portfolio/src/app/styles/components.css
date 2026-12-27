@@ -212,3 +212,18 @@ footer svg {
     width: 11em;
   }
 }
+
+/* Editor */
+.workspace { display: flex; }
+.editor { flex: 1; min-width: 0; height: calc(100vh - 4.35em); overflow-y: auto; color: var(--text-color); overflow-wrap: anywhere; }
+.tab { display: inline-block; padding: 0.6em 1.25em; border-top: 0.125em solid var(--bg--primary); border-right: 0.0625em solid var(--border-color); font-size: 0.9em; }
+.editor-body { max-width: 42em; padding: 0 2em 2em; line-height: 1.6; }
+.editor h1 { font-family: var(--font-ibm-plex-Serif), serif; }
+.editor h2 { font-size: 1.05em; margin: 1.5em 0 0; }
+.editor p { margin: 0.25em 0; }
+.editor .meta { color: rgb(170, 170, 170); }
+.editor a { color: rgb(100, 180, 255); }
+@media (max-width: 40em) {
+  .editor-body { padding: 0 1em 2em; }
+  header nav, .footer .group-right { display: none; }
+}
