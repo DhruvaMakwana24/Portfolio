@@ -10,6 +10,7 @@ const FILE_ICONS = {
   "about.js": "readme",
   "projects.js": "react",
   "skills.js": "tune",
+  "certificates.js": "certificate",
   "contact.js": "email",
 };
 

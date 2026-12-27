@@ -49,3 +49,6 @@ sections["projects.js"].items.push(
   repo("Arcane", "Arcane", "PHP, CSS", "An online treasure hunt where players solve puzzles to reach the next round."),
   repo("Interview-website", "Interview website", "PHP, CSS", "A web project with an admin panel."),
 );
+
+sections["certificates.js"] = { title: "Certificates", items: [] };
+files.splice(files.indexOf("contact.js"), 0, "certificates.js");
