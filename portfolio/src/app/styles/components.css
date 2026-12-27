@@ -250,3 +250,13 @@ footer svg {
 /* Project images */
 .card .card-cover { padding: 0; margin-bottom: 1em; background: none; }
 .card-cover img { display: block; width: 100%; aspect-ratio: 20 / 11; object-fit: cover; }
+
+/* Medium-size cards */
+.cards { grid-template-columns: repeat(auto-fill, minmax(min(14em, 100%), 16em)); gap: 1em; }
+.card .card-cover { margin-bottom: 0.6em; }
+.card-cover img { aspect-ratio: 2 / 1; }
+.card-body { padding: 0 0.9em 0.9em; }
+.editor .card h2 { font-size: 1.05em; }
+.card-body p { font-size: 0.82em; line-height: 1.5; }
+.tags li { font-size: 0.72em; }
+.editor a.card-button { padding: 0.35em; font-size: 0.82em; }
