@@ -9,6 +9,7 @@ const Cards = ({ items }) => (
         <p className="meta">{item.meta.replace(" (view on GitHub)", "")}</p>
         <p>{item.text}</p>
         {item.href && <a href={item.href}>View on GitHub</a>}
+        {item.certificate && <a href={item.certificate} target="_blank" rel="noopener noreferrer">View certificate</a>}
         <Wire index={i} />
       </article>
     ))}

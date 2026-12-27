@@ -14,9 +14,7 @@ export const sections = {
   "projects.js": {
     title: "Projects",
     items: [
-      { name: "SAP Procurement Copilot", meta: "Python, PostgreSQL, pgvector, Ollama, Docker", text: "A multi-agent assistant for purchasing questions, with human approval, retries and fallbacks. Uses fictional company data." },
-      { name: "CrisisSentinel", meta: "Team of three, Nebius x NVIDIA hackathon", text: "Shows how a real-world supply disruption could affect a fictional carmaker’s orders and money, then suggests a response. I built the procurement data layer and the tests." },
-      { name: "Used-car price prediction", meta: "Python, Pandas, scikit-learn", text: "Predicts resale prices from UK market data using linear regression and random forest." },
+      { name: "Used-car price prediction", meta: "Python, Pandas, scikit-learn", text: "Predicts resale prices from UK market data using linear regression and random forest.", certificate: "/certificates/certificate.pdf" },
     ],
   },
   "skills.js": {
@@ -45,8 +43,9 @@ const repo = (name, title, meta, text) => ({ name: title, meta: `${meta} (view o
 
 sections["projects.js"].items.push(
   repo("Payflow-Ai-", "Payflow AI (in progress)", "Python, MySQL", "Designing a platform for resolving invoice exceptions. The database models and design documents are in the repo."),
+  repo("CrisisSentinel", "CrisisSentinel", "Team of three, Nebius x NVIDIA hackathon, Python, Nebius", "Shows how a real-world supply disruption could affect a fictional carmaker’s orders and money, then suggests a response. I built the procurement data layer and the tests."),
+  repo("SAP Procurement-Copilot", "Procurement Copilot", "Python, PostgreSQL, pgvector, Ollama, Docker", "A multi-agent assistant for purchasing questions, with human approval, retries and fallbacks. Uses fictional company data."),
   repo("Team-Maverickes-Website", "Team Mavericks website", "PHP", "A team website with event registration, meeting scheduling and task management."),
   repo("Arcane", "Arcane", "PHP, CSS", "An online treasure hunt where players solve puzzles to reach the next round."),
   repo("Interview-website", "Interview website", "PHP, CSS", "A web project with an admin panel."),
-  repo("Portfolio", "This portfolio", "Next.js, React", "The VS Code-style site you are looking at."),
 );
