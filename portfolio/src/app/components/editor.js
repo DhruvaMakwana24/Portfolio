@@ -4,12 +4,22 @@ import Cards from "./cards";
 import Skills from "./skills";
 import Certificates from "./certificates";
 
-const Editor = ({ activeFile }) => {
+const Editor = ({ activeFile, children }) => {
+  if (!activeFile) {
+    return (
+      <main className="editor">
+        {children}
+        <p className="no-file">Open a file from the Explorer.</p>
+      </main>
+    );
+  }
+
   const { title, intro, items } = sections[activeFile];
 
   return (
     <main className="editor">
-      <div className="tab">{activeFile}</div>
+      {children}
+      <div className="editor-scroll" key={activeFile}>
       <div className={["projects.js", "certificates.js", "skills.js"].includes(activeFile) ? "editor-body wide" : "editor-body"}>
         <h1>{title}</h1>
         {intro && <p>{intro}</p>}
@@ -22,6 +32,7 @@ const Editor = ({ activeFile }) => {
             {item.text && <p>{item.text}</p>}
           </section>
         ))}
+      </div>
       </div>
     </main>
   );

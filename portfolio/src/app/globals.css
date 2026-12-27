@@ -1,10 +1,18 @@
 
 :root{
-  background-color: rgb(37, 37, 37);
-  --border-color: rgba(99, 99, 99, 0.454);
-  --bg-color-header:rgb(15, 15, 15);
-  --text-color:white;
-  --bg--primary:rgb(3, 117, 224);
+  /* GitHub Dark, matching the VS Code theme */
+  --bg-editor: #0d1117;
+  --bg-panel: #010409;
+  --bg-hover: #151b23;
+  --bg-selected: #1a1e25;
+  --border-color: #30363d;
+  --bg-color-header: #0d1117;
+  --text-color: #f0f6fc;
+  --text-muted: #9198a1;
+  --accent-tab: #f78166;
+  --link: #4493f8;
+  background-color: var(--bg-editor);
+  color-scheme: dark;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   flex-direction: column;

@@ -1,14 +1,14 @@
 import React from "react";
 
-// [title, VS Code colour, skills, where you used or learned them]
+// [title, GitHub Dark colour, skills, where you used or learned them]
 const GROUPS = [
-  ["Programming", "#4fc1ff", "Python, JavaScript, SQL, PHP, HTML, CSS", "GitHub projects"],
-  ["Web development", "#4ec9b0", "Next.js, React, Bootstrap, jQuery", "GitHub projects, Microsoft workshop"],
-  ["Data and AI", "#c586c0", "Pandas, scikit-learn, Machine learning, Data analysis, NLP, RAG, Ollama, Virtual agents", "Projects, ProoV, PICT, IBM, Deloitte"],
-  ["Databases", "#dcdcaa", "MySQL, PostgreSQL, pgvector, SQLAlchemy", "Payflow AI, PHP sites, Procurement Copilot"],
-  ["Cloud and DevOps", "#ce9178", "Google Cloud, DevOps, Docker, Git, GitHub", "Udemy courses, GitHub projects"],
-  ["Security", "#f48771", "Cyber security, Forensic technology", "Deloitte job simulation"],
-  ["Spoken languages", "#b5cea8", "English (C2), German (learning, A1–A2)", ""],
+  ["Programming", "#79c0ff", "Python, JavaScript, SQL, PHP, HTML, CSS", "GitHub projects"],
+  ["Web development", "#7ee787", "Next.js, React, Bootstrap, jQuery", "GitHub projects, Microsoft workshop"],
+  ["Data and AI", "#d2a8ff", "Pandas, scikit-learn, Machine learning, Data analysis, NLP, RAG, Ollama, Virtual agents", "Projects, ProoV, PICT, IBM, Deloitte"],
+  ["Databases", "#ffa657", "MySQL, PostgreSQL, pgvector, SQLAlchemy", "Payflow AI, PHP sites, Procurement Copilot"],
+  ["Cloud and DevOps", "#a5d6ff", "Google Cloud, DevOps, Docker, Git, GitHub", "Udemy courses, GitHub projects"],
+  ["Security", "#ff7b72", "Cyber security, Forensic technology", "Deloitte job simulation"],
+  ["Spoken languages", "#e3b341", "English (C2), German (learning, A1–A2)", ""],
 ];
 
 const Skills = () => (

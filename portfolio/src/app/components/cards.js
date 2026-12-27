@@ -6,8 +6,8 @@ const slug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^
 const COVERS = ["used-car-price-prediction", "payflow-ai-in-progress", "crisissentinel", "procurement-copilot", "team-mavericks-website", "arcane", "interview-website"];
 const cover = (item) => item.image || `/covers/${COVERS.includes(slug(item.name)) ? slug(item.name) : "default"}.svg`;
 
-// VS Code syntax colours, one per card
-const ACCENTS = ["#4fc1ff", "#4ec9b0", "#c586c0", "#dcdcaa", "#ce9178", "#9cdcfe", "#b5cea8", "#f48771"];
+// GitHub Dark syntax colours, one per card
+const ACCENTS = ["#79c0ff", "#7ee787", "#d2a8ff", "#ffa657", "#a5d6ff", "#56d4dd", "#e3b341", "#ff7b72"];
 
 const LinkButton = ({ href, children }) => (
   <a className="card-button" href={href} target="_blank" rel="noopener noreferrer">

@@ -6,7 +6,7 @@ import "../styles/components.css";
 
 import { files, GITHUB_URL } from "../data/portfolio";
 
-const FILE_ICONS = {
+export const FILE_ICONS = {
   "about.js": "readme",
   "projects.js": "react",
   "skills.js": "tune",
