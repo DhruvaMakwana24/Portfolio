@@ -39,3 +39,14 @@ export const sections = {
 };
 
 export const files = Object.keys(sections);
+
+// Public GitHub repositories
+const repo = (name, title, meta, text) => ({ name: title, meta: `${meta} (view on GitHub)`, href: `${GITHUB_URL}/${name}`, text });
+
+sections["projects.js"].items.push(
+  repo("Payflow-Ai-", "Payflow AI (in progress)", "Python, MySQL", "Designing a platform for resolving invoice exceptions. The database models and design documents are in the repo."),
+  repo("Team-Maverickes-Website", "Team Mavericks website", "PHP", "A team website with event registration, meeting scheduling and task management."),
+  repo("Arcane", "Arcane", "PHP, CSS", "An online treasure hunt where players solve puzzles to reach the next round."),
+  repo("Interview-website", "Interview website", "PHP, CSS", "A web project with an admin panel."),
+  repo("Portfolio", "This portfolio", "Next.js, React", "The VS Code-style site you are looking at."),
+);
