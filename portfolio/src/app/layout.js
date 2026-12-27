@@ -21,13 +21,13 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body  className={`${inter.variable} ${ibmPlexSerif.variable}`}>
+    <html lang="en" suppressHydrationWarning>
+      <body
+        className={`${inter.variable} ${ibmPlexSerif.variable}`}
+        suppressHydrationWarning
+      >
         {children}
       </body>
-      
-      
     </html>
-    
   );
 }
