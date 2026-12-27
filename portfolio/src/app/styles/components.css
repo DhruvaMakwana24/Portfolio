@@ -279,3 +279,13 @@ footer svg {
 .editor .cert h2 { margin: 0.75em 0 0.25em; font-size: 1em; }
 .editor .cert p { flex: 1; margin: 0 0 0.75em; font-size: 0.82em; color: rgb(180, 180, 180); }
 .editor .cert a { padding: 0.35em; border-radius: 2em; background: white; color: rgb(20, 20, 20); text-align: center; text-decoration: none; font-weight: 600; font-size: 0.82em; }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18em, 100%), 1fr)); gap: 1em; margin-top: 1em; }
+.skill-group { display: flex; flex-direction: column; padding: 1em 1.25em; border-radius: 1em; background: color-mix(in srgb, var(--accent) 9%, rgb(20, 20, 20)); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); transition: transform 0.2s, border-color 0.2s; }
+.skill-group:hover { transform: translateY(-3px); border-color: var(--accent); }
+.editor .skill-group h2 { margin: 0 0 0.75em; color: var(--accent); }
+.skill-group ul { display: flex; flex-wrap: wrap; gap: 0.5em; list-style: none; margin: 0 0 1em; padding: 0; }
+.skill-group li { padding: 0.2em 0.8em; border-radius: 2em; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); background: rgba(255, 255, 255, 0.05); font-size: 0.85em; }
+.editor .skill-group p { margin: auto 0 0; font-size: 0.75em; color: rgb(160, 160, 160); }
+@media (prefers-reduced-motion: reduce) { .skill-group { transition: none; } .skill-group:hover { transform: none; } }
