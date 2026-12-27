@@ -1,11 +1,11 @@
 import Header from "../app/components/header"
-import Sidebar from "../app/components/sidebar"
+import Workspace from "../app/components/workspace"
 import Footer from "../app/components/footer"
 export default function Home() {
   return (
     <div>
       <Header></Header>
-      <Sidebar></Sidebar>
+      <Workspace></Workspace>
       <Footer></Footer>
     </div>
   );

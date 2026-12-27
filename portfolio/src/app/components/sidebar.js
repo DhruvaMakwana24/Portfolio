@@ -4,12 +4,10 @@ import React, { useState } from "react";
 import Image from "next/image";
 import "../styles/components.css";
 
-const GITHUB_URL = "https://github.com/DhruvaMakwana24";
-const FILES = ["about.js", "projects.js", "skills.js", "contact.js"];
+import { files, GITHUB_URL } from "../data/portfolio";
 
-const Sidebar = () => {
+const Sidebar = ({ activeFile, onSelect }) => {
   const [isOpen, setIsOpen] = useState(true);
-  const [activeFile, setActiveFile] = useState(FILES[0]);
 
   return (
     <aside className="sidebar">
@@ -43,12 +41,12 @@ const Sidebar = () => {
             Portfolio
           </p>
           <ul>
-            {FILES.map((file) => (
+            {files.map((file) => (
               <li key={file}>
                 <button
                   type="button"
                   className={file === activeFile ? "file active" : "file"}
-                  onClick={() => setActiveFile(file)}
+                  onClick={() => onSelect(file)}
                 >
                   <Image src="/icons/code.svg" alt="" width={16} height={16} />
                   {file}
