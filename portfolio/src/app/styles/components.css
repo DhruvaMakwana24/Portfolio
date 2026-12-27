@@ -246,3 +246,7 @@ footer svg {
 .editor a.card-button { display: block; padding: 0.55em; border-radius: 2em; background: white; color: rgb(20, 20, 20); text-align: center; text-decoration: none; font-weight: 600; font-size: 0.92em; }
 .editor a.card-button:hover { background: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+
+/* Project images */
+.card .card-cover { padding: 0; margin-bottom: 1em; background: none; }
+.card-cover img { display: block; width: 100%; aspect-ratio: 20 / 11; object-fit: cover; }
