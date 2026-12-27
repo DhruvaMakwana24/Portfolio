@@ -6,6 +6,13 @@ import "../styles/components.css";
 
 import { files, GITHUB_URL } from "../data/portfolio";
 
+const FILE_ICONS = {
+  "about.js": "readme",
+  "projects.js": "react",
+  "skills.js": "tune",
+  "contact.js": "email",
+};
+
 const Sidebar = ({ activeFile, onSelect }) => {
   const [isOpen, setIsOpen] = useState(true);
 
@@ -37,7 +44,7 @@ const Sidebar = ({ activeFile, onSelect }) => {
         <div className="explorer">
           <p className="explorer-title">Explorer</p>
           <p className="explorer-folder">
-            <Image src="/icons/folder.svg" alt="" width={16} height={16} />
+            <Image src="/icons/explorer/folder-src-open.svg" alt="" width={16} height={16} />
             Portfolio
           </p>
           <ul>
@@ -48,7 +55,7 @@ const Sidebar = ({ activeFile, onSelect }) => {
                   className={file === activeFile ? "file active" : "file"}
                   onClick={() => onSelect(file)}
                 >
-                  <Image src="/icons/code.svg" alt="" width={16} height={16} />
+                  <Image src={`/icons/explorer/${FILE_ICONS[file]}.svg`} alt="" width={16} height={16} />
                   {file}
                 </button>
               </li>

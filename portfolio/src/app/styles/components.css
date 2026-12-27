@@ -227,3 +227,6 @@ footer svg {
   .editor-body { padding: 0 1em 2em; }
   header nav, .footer .group-right { display: none; }
 }
+
+/* Keep the explorer icons in colour */
+.sidebar .explorer img { filter: none; }
