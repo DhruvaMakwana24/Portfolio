@@ -118,3 +118,97 @@ footer svg {
   
   
   
+/* Sidebar */
+.sidebar {
+  display: flex;
+  height: calc(100vh - 4.35em); /* leaves room for header and footer */
+  color: var(--text-color);
+}
+
+.sidebar button {
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sidebar img {
+  filter: brightness(0) invert(1);
+}
+
+.activity-bar {
+  display: flex;
+  flex-direction: column;
+  width: 3em;
+  background-color: var(--bg-color-header);
+  border-right: 0.0625em solid var(--border-color);
+}
+
+.activity-item {
+  display: flex;
+  justify-content: center;
+  padding: 0.75em 0;
+  border-left: 0.125em solid transparent !important;
+  opacity: 0.5;
+}
+
+.activity-item:hover,
+.activity-item.active {
+  opacity: 1;
+}
+
+.activity-item.active {
+  border-left-color: var(--bg--primary) !important;
+}
+
+.explorer {
+  width: 15em;
+  overflow-y: auto;
+  background-color: rgb(24, 24, 24);
+  border-right: 0.0625em solid var(--border-color);
+  font-size: 0.9em;
+}
+
+.explorer-title {
+  margin: 0;
+  padding: 0.75em 1.25em;
+}
+
+.explorer-folder {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0.25em 0.75em;
+  font-weight: 600;
+}
+
+.explorer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.explorer .file {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  width: 100%;
+  padding: 0.3em 2em;
+  text-align: left;
+}
+
+.explorer .file:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.explorer .file.active {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 40em) {
+  .explorer {
+    width: 11em;
+  }
+}
