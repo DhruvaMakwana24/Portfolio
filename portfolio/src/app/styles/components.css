@@ -260,3 +260,13 @@ footer svg {
 .card-body p { font-size: 0.82em; line-height: 1.5; }
 .tags li { font-size: 0.72em; }
 .editor a.card-button { padding: 0.35em; font-size: 0.82em; }
+
+/* Equal-height cards with read more */
+.cards { align-items: start; }
+.editor .card h2 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .card-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; height: 4.5em; }
+.sidebar ~ .editor .read-more { align-self: flex-start; padding: 0; border: none; background: none; color: var(--accent); font: inherit; font-size: 0.8em; cursor: pointer; }
+.card .tags { height: 1.6em; overflow: hidden; margin: 0 0 0.75em; padding-top: 0; margin-top: 0.5em; }
+.editor .card.open h2 { white-space: normal; }
+.card.open .card-text { display: block; height: auto; }
+.card.open .tags { height: auto; }
