@@ -3,40 +3,45 @@
 import React from "react";
 import Avatar from "./avatar";
 
-const RESUME = [
-  ["Profile", ["M.Sc. SAP Engineering & Analytics student and computer science graduate, focused on AI assistants, RAG pipelines and backend APIs on business data."]],
-  ["Looking for", ["A working student role in AI engineering and software development: up to 20 h a week in term, 40 h in breaks."]],
-  ["Education", ["M.Sc. SAP Engineering & Analytics, Hochschule Fresenius, 2026–2028 (grade 1.5)", "B.E./B.Tech. Computer Science, KIT College of Engineering, 2025"]],
-  ["Experience", ["Web Development Intern, SFS India Pvt Ltd, Jan–Apr 2025"]],
-  ["Projects", ["SAP Procurement Copilot", "PayFlow AI (in progress)", "CrisisSentinel (hackathon, team of 3)", "Used-car price prediction"]],
-  ["Languages", ["English C2, German A2"]],
-];
-
-const About = ({ onSelect }) => (
+const About = ({ items, onSelect }) => (
   <div className="about">
     <div className="hero">
       <div className="hero-art">
+        <span className="hero-logo">Dhruva</span>
         <span className="hero-name" aria-hidden="true">DHRUVA</span>
         <Avatar />
-        <div className="hero-text">
-          <h1>Hi, I’m <em>Dhruva</em>. I build <em>data and AI</em> projects for real business problems.</h1>
-          <button type="button" className="hero-main" onClick={() => onSelect("projects.js")}>View my work →</button>
-          <button type="button" className="hero-ghost" onClick={() => onSelect("contact.js")}>Get in touch</button>
+        <div className="hero-actions">
+          <p>— SAP, data and AI student</p>
+          <button type="button" className="hero-main" onClick={() => onSelect("projects.js")}>
+            View my work <span>→</span>
+          </button>
+          <button type="button" className="hero-link" onClick={() => onSelect("contact.js")}>
+            Get in touch
+          </button>
         </div>
       </div>
 
-      <aside className="resume" aria-label="Resume">
-        <header>
-          <h2>Resume</h2>
-          <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">Download CV (German)</a>
-        </header>
-        {RESUME.map(([title, lines]) => (
-          <section key={title}>
-            <h3>{title}</h3>
-            {lines.map((line) => <p key={line}>{line}</p>)}
-          </section>
-        ))}
-      </aside>
+      <div className="hero-panel">
+        <h1>
+          Hi, I’m <em>Dhruva</em>. I build <em>data and AI</em> projects for real business problems.
+        </h1>
+        <div className="hero-resume">
+          <strong>Dhruva Makwana</strong>
+          <span>M.Sc. SAP Engineering &amp; Analytics</span>
+          <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">Download CV →</a>
+        </div>
+        <p className="hero-status">● Open to internships and working student roles</p>
+        <p>Heidelberg, Germany</p>
+      </div>
+    </div>
+
+    <div className="about-list">
+      {items.map((item) => (
+        <section key={item.name}>
+          <h2>{item.name}</h2>
+          <p className="meta">{item.meta}</p>
+        </section>
+      ))}
     </div>
   </div>
 );

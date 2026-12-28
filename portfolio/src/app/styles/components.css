@@ -308,23 +308,27 @@ footer svg {
 
 /* About hero */
 .about { container-type: inline-size; }
-.hero { --neon: #00e5ff; display: grid; grid-template-columns: 3fr 2fr; gap: 0.75em; padding: 0.75em; min-height: max(34em, calc(100vh - 9.5em)); background: var(--bg-editor); color: #fff; }
-.hero-art { display: flex; flex-direction: column; position: relative; min-width: 0; }
-.hero-name { position: absolute; top: 6%; width: 100%; text-align: center; font: 900 21cqw/1 Impact, "Arial Narrow", sans-serif; color: transparent; -webkit-text-stroke: 2px var(--neon); filter: drop-shadow(0 0 10px var(--neon)); opacity: 0.55; }
-.hero-avatar { position: relative; flex: 1; min-height: 20em; }
-.hero-avatar canvas { position: absolute; inset: 0; }
-.hero-text { position: relative; }
-.editor .hero-text h1 { margin: 0 0 0.75em; font-family: inherit; font-size: 1.5em; line-height: 1.3; }
-.hero em { font-style: normal; color: var(--neon); }
-.sidebar ~ .editor .hero-main, .sidebar ~ .editor .hero-ghost { border: 1px solid var(--neon); border-radius: 2em; padding: 0.55em 1.3em; margin: 0 0.6em 0.5em 0; font: inherit; font-weight: 700; cursor: pointer; }
-.sidebar ~ .editor .hero-main { background: var(--neon); color: #000; box-shadow: 0 0 14px rgba(0, 229, 255, 0.5); }
-.sidebar ~ .editor .hero-ghost { background: #000; color: #fff; }
-.resume { background: #000; border: 1px solid rgba(0, 229, 255, 0.4); border-radius: 1em; padding: 1.25em; font-size: 0.88em; }
-.resume header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75em; }
-.editor .resume h2 { margin: 0; font-size: 1.4em; }
-.editor .resume a { padding: 0.4em 1em; border-radius: 2em; background: var(--neon); color: #000; font-weight: 700; text-decoration: none; }
-.editor .resume h3 { margin: 1.1em 0 0.25em; font-size: 0.8em; letter-spacing: 0.12em; text-transform: uppercase; color: var(--neon); }
-.editor .resume p { margin: 0.2em 0; }
-.hero .hero-name { white-space: nowrap; font-size: 13cqw; }
-.hero .resume header { background: none; border: none; padding: 0; height: auto; }
-@container (max-width: 46em) { .hero { grid-template-columns: 1fr; } }
+.hero { --neon: #00e5ff; display: grid; grid-template-columns: 2fr 1fr; margin: 0.75em; border: 1px solid var(--border-color); border-radius: 1.25em; overflow: hidden; background: var(--bg-editor); color: #fff; min-height: max(32em, calc(100vh - 9.5em)); }
+.hero-art { container-type: inline-size; position: relative; overflow: hidden; min-width: 0; }
+.hero-logo { position: absolute; top: 1em; left: 1.25em; font-weight: 700; z-index: 2; }
+.hero-name { position: absolute; top: 9%; width: 100%; text-align: center; white-space: nowrap; font: 900 23cqw/1 Impact, "Arial Narrow", sans-serif; color: #fff; text-shadow: 0 0 6px var(--neon), 0 0 18px var(--neon), 0 0 42px var(--neon); }
+.avatar-turn { --x: 0; --y: 0; position: absolute; inset: 8% 0 0; transform-origin: 50% 100%; transform: perspective(900px) rotateY(calc(var(--x) * 22deg)) rotateX(calc(var(--y) * -8deg)); transition: transform 0.25s ease-out; }
+.avatar-float { width: 100%; height: 100%; transform-origin: 50% 100%; animation: float 4s ease-in-out infinite; }
+.lid { opacity: 0; animation: blink 4s infinite; }
+@keyframes float { 0%, 100% { transform: translateY(10px) rotate(-0.8deg); } 50% { transform: translateY(0) rotate(0.8deg); } }
+@keyframes blink { 0%, 94%, 98%, 100% { opacity: 0; } 95%, 97% { opacity: 1; } }
+.hero-actions { position: absolute; left: 1.25em; bottom: 1.25em; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75em; max-width: 20em; text-shadow: 0 1px 5px #000; }
+.editor .hero-actions p { width: 100%; margin: 0; font-size: 0.8em; letter-spacing: 0.1em; text-transform: uppercase; }
+.sidebar ~ .editor .hero-main { border: none; border-radius: 2em; padding: 0.5em 0.6em 0.5em 1.2em; background: var(--neon); color: #000; font: inherit; font-weight: 700; cursor: pointer; text-shadow: none; }
+.hero-main span { display: inline-block; margin-left: 0.6em; padding: 0 0.45em; border-radius: 50%; background: #000; color: var(--neon); }
+.sidebar ~ .editor .hero-link { border: none; background: none; color: #fff; font: inherit; text-decoration: underline; cursor: pointer; text-shadow: inherit; }
+.hero-panel { display: flex; flex-direction: column; margin: 0.75em; padding: 1.5em; border-radius: 1em; background: #000; border: 1px solid rgba(0, 229, 255, 0.35); }
+.editor .hero-panel h1 { margin: 0 0 auto; font-family: inherit; font-size: 1.5em; line-height: 1.25; }
+.hero-panel em { font-style: normal; color: var(--neon); }
+.hero-resume { display: flex; flex-direction: column; gap: 0.25em; margin: 1.5em 0 1em; padding: 1em; border-radius: 0.8em; background: var(--bg-editor); font-size: 0.9em; }
+.editor .hero-resume a { margin-top: 0.75em; padding: 0.5em 1em; border-radius: 2em; background: var(--neon); color: #000; font-weight: 700; text-decoration: none; }
+.editor .hero-panel p { font-size: 0.8em; }
+.editor .hero-status { color: var(--neon); margin-top: 1.5em; }
+.about-list { padding: 0 2em 2em; }
+@container (max-width: 42em) { .hero { grid-template-columns: 1fr; } .hero-art { min-height: 32em; } }
+@media (prefers-reduced-motion: reduce) { .avatar-float, .lid { animation: none; } }
