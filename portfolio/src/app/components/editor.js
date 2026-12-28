@@ -1,6 +1,7 @@
 import React from "react";
 import { sections } from "../data/portfolio";
 import Cards from "./cards";
+import Contact from "./contact";
 import About from "./about";
 import Skills from "./skills";
 import Certificates from "./certificates";
@@ -32,10 +33,10 @@ const Editor = ({ activeFile, onSelect, children }) => {
     <main className="editor">
       {children}
       <div className="editor-scroll" key={activeFile}>
-      <div className={["projects.js", "certificates.js", "skills.js"].includes(activeFile) ? "editor-body wide" : "editor-body"}>
+      <div className={["projects.js", "certificates.js", "skills.js", "contact.js"].includes(activeFile) ? "editor-body wide" : "editor-body"}>
         <h1>{title}</h1>
         {intro && <p>{intro}</p>}
-        {activeFile === "skills.js" ? <Skills /> : activeFile === "certificates.js" ? <Certificates /> : activeFile === "projects.js" ? <Cards items={items} /> : items.map((item) => (
+        {activeFile === "contact.js" ? <Contact items={items} /> : activeFile === "skills.js" ? <Skills /> : activeFile === "certificates.js" ? <Certificates /> : activeFile === "projects.js" ? <Cards items={items} /> : items.map((item) => (
           <section key={item.name}>
             <h2>{item.name}</h2>
             <p className="meta">

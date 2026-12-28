@@ -361,3 +361,14 @@ footer svg {
 .about .hero-resume { background: #161b22; }
 .about .hero-actions { background: #d1d5db; }
 .editor .about .hero-panel em, .editor .about .hero-panel .hero-status { color: #4da3ff; }
+
+/* Contact cards */
+.contacts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(16em, 100%), 18em)); gap: 1em; margin-top: 1em; }
+.editor a.contact-card { display: flex; flex-direction: column; gap: 0.4em; padding: 1.25em; border-radius: 1em; color: var(--text-color); text-decoration: none; background: color-mix(in srgb, var(--accent) 9%, #0d1117); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); transition: transform 0.2s, border-color 0.2s; }
+.editor a.contact-card:hover, .editor a.contact-card:focus-visible { transform: translateY(-4px); border-color: var(--accent); }
+.contact-logo { display: flex; align-items: center; justify-content: center; width: 3em; height: 3em; margin-bottom: 0.5em; border-radius: 0.8em; background: rgba(255, 255, 255, 0.07); }
+.contact-logo img { width: 1.75em; height: 1.75em; }
+.contact-logo img.invert { filter: brightness(0) invert(1); }
+.contact-handle { color: var(--text-muted); font-size: 0.85em; overflow-wrap: anywhere; }
+.contact-action { margin-top: 0.75em; color: var(--accent); font-size: 0.85em; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .editor a.contact-card { transition: none; transform: none; } }
