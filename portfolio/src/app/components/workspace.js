@@ -26,7 +26,7 @@ const Workspace = () => {
   return (
     <div className="workspace">
       <Sidebar activeFile={activeFile} onSelect={openFile} />
-      <Editor activeFile={activeFile}>
+      <Editor activeFile={activeFile} onSelect={openFile}>
         <Navbar openFiles={openFiles} activeFile={activeFile} onSelect={setActiveFile} onClose={closeFile} />
       </Editor>
     </div>

@@ -1,10 +1,11 @@
 import React from "react";
 import { sections } from "../data/portfolio";
 import Cards from "./cards";
+import About from "./about";
 import Skills from "./skills";
 import Certificates from "./certificates";
 
-const Editor = ({ activeFile, children }) => {
+const Editor = ({ activeFile, onSelect, children }) => {
   if (!activeFile) {
     return (
       <main className="editor">
@@ -15,6 +16,17 @@ const Editor = ({ activeFile, children }) => {
   }
 
   const { title, intro, items } = sections[activeFile];
+
+  if (activeFile === "about.js") {
+    return (
+      <main className="editor">
+        {children}
+        <div className="editor-scroll" key={activeFile}>
+          <About items={items} onSelect={onSelect} />
+        </div>
+      </main>
+    );
+  }
 
   return (
     <main className="editor">
