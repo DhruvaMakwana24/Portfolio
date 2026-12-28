@@ -353,3 +353,11 @@ footer svg {
 .about .hero-actions { text-shadow: none; padding: 0.75em; border-radius: 1em; background: rgba(255, 255, 255, 0.92); }
 .sidebar ~ .editor .about .hero-link { color: #000; }
 .editor .about .meta { color: #444; }
+
+/* VS Code gap, black panel, grey corner box */
+.about { background: var(--bg-editor); color: var(--text-color); }
+.editor .about .meta { color: var(--text-muted); }
+.about .hero-panel { background: #000; color: #fff; border-color: #30363d; }
+.about .hero-resume { background: #161b22; }
+.about .hero-actions { background: #d1d5db; }
+.editor .about .hero-panel em, .editor .about .hero-panel .hero-status { color: #4da3ff; }
